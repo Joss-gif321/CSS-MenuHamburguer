@@ -23,7 +23,7 @@
   height: 0.24rem;
   width: 100%;
   border-radius: 999px;
-  background: #0f4ad5;
+  background: #3968d5;
   box-shadow: 0 0.1rem 0.25rem rgba(15, 74, 213, 0.25);
   transition: transform 0.25s ease, background 0.25s ease;
 }
